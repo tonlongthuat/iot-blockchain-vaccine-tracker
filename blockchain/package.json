@@ -1,0 +1,14 @@
+{
+  "name": "vaccine-cold-chain-blockchain",
+  "version": "1.0.0",
+  "description": "Smart contracts for vaccine cold chain traceability",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.2"
+  }
+}
